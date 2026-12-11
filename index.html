@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>指先が、呼吸を奪う距離で — 専用Webリーダー＆詳細キャラクター図鑑</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="指先が呼吸を奪う距離で" />
+  <meta name="theme-color" content="#FAF8F4" />
+  <meta name="description" content="長編恋愛・くすぐりフェティシズム小説『指先が、呼吸を奪う距離で』第1巻を快適に読める専用Webリーダー＆全6名の詳細キャラクター図鑑（手元サイズ・5指計測・ギャラリー付）。" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239E3B33'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' fill='%23FAF8F4' font-family='serif'%3E指%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Reading Progress Bar -->
+  <div id="readingProgressWrap" class="reading-progress-wrap" aria-hidden="true">
+    <div id="readingProgressBar" class="reading-progress-bar"></div>
+  </div>
+
+  <!-- Fixed Editorial Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="header-left">
+        <button id="btnToggleToc" class="icon-btn" type="button" aria-label="目次を開く" title="目次・章一覧">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <line x1="4" y1="12" x2="16" y2="12" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+          </svg>
+          <span class="btn-label hide-sm">目次</span>
+        </button>
+        <button id="btnGoCover" class="brand-btn" type="button" title="表紙・作品トップへ戻る">
+          <span class="brand-vol">第1巻</span>
+          <span class="brand-title">指先が、呼吸を奪う距離で</span>
+        </button>
+      </div>
+
+      <div class="header-right">
+        <button id="btnOpenSeries" class="pill-btn hide-xs" type="button" title="全4巻シリーズ構想を見る">
+          <span class="pill-text">シリーズ構想</span>
+        </button>
+        <button id="btnOpenEncyclopedia" class="pill-btn pill-primary" type="button" title="キャラクター図鑑を開く">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          <span>キャラ図鑑</span>
+        </button>
+        <button id="btnToggleSettings" class="icon-btn" type="button" aria-expanded="false" aria-controls="settingsPopover" title="表示・テーマ設定">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 7V4h16v3" />
+            <path d="M9 20h6" />
+            <path d="M12 4v16" />
+          </svg>
+          <span class="btn-label hide-sm">表示設定</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Typography & Theme Popover -->
+    <div id="settingsPopover" class="settings-popover" hidden role="dialog" aria-label="リーダー表示設定">
+      <div class="setting-group">
+        <div class="setting-label">紙面テーマ</div>
+        <div class="segmented" role="group" aria-label="紙面テーマ選択">
+          <button type="button" class="seg-btn" data-theme-opt="light">
+            <span class="swatch swatch-light"></span>白紙
+          </button>
+          <button type="button" class="seg-btn" data-theme-opt="sepia">
+            <span class="swatch swatch-sepia"></span>文庫セピア
+          </button>
+          <button type="button" class="seg-btn" data-theme-opt="dark">
+            <span class="swatch swatch-dark"></span>夜間墨
+          </button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label">文字サイズ</div>
+        <div class="segmented" role="group" aria-label="文字サイズ選択">
+          <button type="button" class="seg-btn" data-size-opt="15">小</button>
+          <button type="button" class="seg-btn" data-size-opt="17">標準</button>
+          <button type="button" class="seg-btn" data-size-opt="19">大</button>
+          <button type="button" class="seg-btn" data-size-opt="21">特大</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label">書体 / 行間</div>
+        <div class="setting-row-dual">
+          <div class="segmented" role="group" aria-label="書体選択">
+            <button type="button" class="seg-btn" data-font-opt="serif">明朝体</button>
+            <button type="button" class="seg-btn" data-font-opt="sans">ゴシック</button>
+          </div>
+          <div class="segmented" role="group" aria-label="行間選択">
+            <button type="button" class="seg-btn" data-leading-opt="1.95">標準</button>
+            <button type="button" class="seg-btn" data-leading-opt="2.2">広め</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="setting-group setting-toggle-row">
+        <div>
+          <div class="setting-label-inline">本文中キャラ名リンク</div>
+          <div class="setting-hint">タップで即座にキャラ図鑑を開く</div>
+        </div>
+        <button id="btnToggleCharLinks" type="button" class="switch-btn" aria-pressed="true">ON</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Table of Contents Drawer -->
+  <div id="tocBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="tocDrawer" class="toc-drawer" aria-hidden="true" aria-label="目次ナビゲーション">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-eyebrow">VOLUME 01 — TABLE OF CONTENTS</div>
+        <h2 class="drawer-title">指先の予兆、理性の綻び</h2>
+      </div>
+      <button id="btnCloseToc" class="icon-close-btn" type="button" aria-label="目次を閉じる">&times;</button>
+    </div>
+    <div class="drawer-meta-bar">
+      <button id="btnTocGoCover" class="drawer-link-btn" type="button">表紙・あらすじへ</button>
+      <span id="tocTotalChars" class="drawer-char-badge"></span>
+    </div>
+    <nav id="tocList" class="toc-list" aria-label="章一覧"></nav>
+    <div class="drawer-footer">
+      <button id="btnTocOpenSeries" class="btn-outline-full" type="button">全4巻シリーズ構想を見る</button>
+    </div>
+  </aside>
+
+  <!-- Main Content Area (Cover View OR Chapter Reader View) -->
+  <main id="appMain" class="app-main">
+    <!-- Cover / Frontispiece View -->
+    <section id="coverView" class="cover-view">
+      <div class="cover-hero">
+        <div class="cover-editorial-tag">LONG ROMANTIC &amp; SENSORY FICTION — VOLUME 01</div>
+        <h1 class="cover-title">指先が、呼吸を奪う距離で</h1>
+        <p class="cover-subtitle">—— 彼女の10度と、僕の秘密の境界線 ——</p>
+        <div class="cover-vol-banner">
+          <span>第1巻『指先の予兆、理性の綻び』</span>
+          <span class="dot-sep">·</span>
+          <span id="coverWordCount">全9編（プロローグ〜第8章）</span>
+        </div>
+
+        <p class="cover-synopsis" id="coverSynopsis"></p>
+
+        <div class="cover-actions">
+          <button id="btnStartReading" class="cta-primary" type="button">第1巻を最初から読む</button>
+          <button id="btnResumeReading" class="cta-secondary" type="button" hidden>前回の続きから読む</button>
+          <button id="btnCoverEncyclopedia" class="cta-ghost" type="button">キャラクター図鑑を開く</button>
+        </div>
+      </div>
+
+      <!-- Featured Cast Strip -->
+      <section class="cover-section" aria-labelledby="castHeading">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">DRAMATIS PERSONAE</span>
+            <h2 id="castHeading" class="section-title">登場人物・指先データ収録（全6名）</h2>
+          </div>
+          <button id="btnCastSeeAll" class="text-link-btn" type="button">図鑑で詳細データ・手元写真を見る →</button>
+        </div>
+        <div id="coverCastGrid" class="cast-grid"></div>
+      </section>
+
+      <!-- Full Volume 1 Chapters Index -->
+      <section class="cover-section" aria-labelledby="chaptersHeading">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">VOLUME 01 CHAPTERS</span>
+            <h2 id="chaptersHeading" class="section-title">第1巻 目次</h2>
+          </div>
+          <button id="btnCoverSeriesModal" class="text-link-btn" type="button">全4巻構想・続編ロードマップ →</button>
+        </div>
+        <div id="coverChapterList" class="chapter-index-list"></div>
+      </section>
+    </section>
+
+    <!-- Chapter Reading View -->
+    <article id="readerView" class="reader-view" hidden>
+      <div class="chapter-header">
+        <div class="chapter-crumb">
+          <button id="btnBackToCoverTop" class="crumb-link" type="button">表紙へ</button>
+          <span aria-hidden="true">/</span>
+          <span id="readerChapterLabel"></span>
+        </div>
+        <div id="readerChapterNumber" class="chapter-num-kicker"></div>
+        <h1 id="readerChapterTitle" class="chapter-title"></h1>
+        <p id="readerChapterSubtitle" class="chapter-subtitle"></p>
+        <blockquote id="readerChapterEpigraph" class="chapter-epigraph" hidden></blockquote>
+      </div>
+
+      <div id="readerBody" class="reader-body"></div>
+
+      <footer class="chapter-footer">
+        <div class="chapter-end-ornament"><span>❦</span></div>
+        <div id="chapterStatusNote" class="chapter-status-note"></div>
+        <nav class="chapter-nav" aria-label="前後の章">
+          <button id="btnPrevChapter" class="nav-card nav-prev" type="button">
+            <span class="nav-dir">← 前の章</span>
+            <span id="prevChapterTitle" class="nav-name"></span>
+          </button>
+          <button id="btnNextChapter" class="nav-card nav-next" type="button">
+            <span class="nav-dir">次の章 →</span>
+            <span id="nextChapterTitle" class="nav-name"></span>
+          </button>
+        </nav>
+        <div id="vol1FinalePanel" class="finale-panel" hidden>
+          <div class="finale-kicker">END OF VOLUME 01 — TO BE CONTINUED</div>
+          <h3 class="finale-heading">第1巻『指先の予兆、理性の綻び』完</h3>
+          <p class="finale-desc">
+            秘密の裏アカウント『@yubisaki_085』の露見、そして明日から始まる箱根コテージ旅行——。<br />
+            絵里香・香菜・凛子・澪、4人の指先が交錯する第2巻以降の展開構想を収録しています。
+          </p>
+          <div class="finale-actions">
+            <button id="btnFinaleSeries" class="cta-primary" type="button">第2巻予告・全4巻構想を見る</button>
+            <button id="btnFinaleEncyclopedia" class="cta-secondary" type="button">キャラ図鑑でネタバレ設定を解禁</button>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Character Encyclopedia Modal -->
+  <div id="encyclopediaModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="encyCharName">
+    <div class="ency-shell">
+      <div class="ency-topbar">
+        <div class="ency-topbar-left">
+          <span class="ency-kicker">CHARACTER DOSSIER &amp; HAND ARCHIVE</span>
+          <span class="ency-topbar-sub">人物図鑑・手元計測データ</span>
+        </div>
+        <button id="btnCloseEncyclopedia" class="icon-close-btn" type="button" aria-label="図鑑を閉じる">&times;</button>
+      </div>
+
+      <!-- Character Switcher Strip -->
+      <div id="encyRosterStrip" class="ency-roster-strip" role="tablist" aria-label="キャラクター選択"></div>
+
+      <!-- Tabs Bar -->
+      <div class="ency-tabs-bar" role="tablist" aria-label="図鑑表示切替">
+        <button type="button" class="ency-tab is-active" data-ency-tab="profile" role="tab" aria-selected="true">プロフィール</button>
+        <button type="button" id="tabHandLabel" class="ency-tab" data-ency-tab="hands" role="tab" aria-selected="false">手元・くすぐり詳細</button>
+        <button type="button" class="ency-tab" data-ency-tab="gallery" role="tab" aria-selected="false">ギャラリー</button>
+      </div>
+
+      <!-- Scrollable Encyclopedia Content -->
+      <div id="encyContent" class="ency-content"></div>
+    </div>
+  </div>
+
+  <!-- Series Roadmap Modal -->
+  <div id="seriesModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="seriesModalTitle">
+    <div class="series-shell">
+      <div class="ency-topbar">
+        <div>
+          <span class="ency-kicker">SERIES ROADMAP — 全4巻大作構想</span>
+          <h2 id="seriesModalTitle" class="series-modal-title">『指先が、呼吸を奪う距離で』全体構成</h2>
+        </div>
+        <button id="btnCloseSeries" class="icon-close-btn" type="button" aria-label="シリーズ構想を閉じる">&times;</button>
+      </div>
+      <div id="seriesBody" class="series-body"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div id="lightboxModal" class="lightbox-overlay" hidden role="dialog" aria-modal="true" aria-label="画像拡大ビューア">
+    <button id="btnLightboxClose" class="lightbox-close" type="button" aria-label="拡大表示を閉じる">&times;</button>
+    <button id="btnLightboxPrev" class="lightbox-nav lightbox-prev" type="button" aria-label="前の画像">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
+    </figure>
+    <button id="btnLightboxNext" class="lightbox-nav lightbox-next" type="button" aria-label="次の画像">›</button>
+  </div>
+
+  <!-- Data Scripts -->
+  <script src="js/data/meta.js"></script>
+  <script src="js/data/characters.js"></script>
+  <script src="js/data/ch00_prologue.js"></script>
+  <script src="js/data/ch01.js"></script>
+  <script src="js/data/ch02.js"></script>
+  <script src="js/data/ch03.js"></script>
+  <script src="js/data/ch04.js"></script>
+  <script src="js/data/ch05.js"></script>
+  <script src="js/data/ch06.js"></script>
+  <script src="js/data/ch07.js"></script>
+  <script src="js/data/ch08_epilogue.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
