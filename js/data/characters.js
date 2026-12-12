@@ -18,6 +18,14 @@ window.NOVEL_CHARACTERS = [
     fullImage: "assets/images/erika_full.webp",
     handImage: "assets/images/erika_hand.webp",
     handImageNote: "※実写スタジオマクロ資料：鍵盤上で10度（ド〜1オクターブ上のミ）を余裕で押さえる白く透き通る細長い指",
+    handPhotos: [
+      {
+        id: "main",
+        label: "実写手元",
+        src: "assets/images/erika_hand.webp",
+        note: "※実写スタジオマクロ資料：鍵盤上で10度（ド〜1オクターブ上のミ）を余裕で押さえる白く透き通る細長い指"
+      }
+    ],
     personality:
       "育ちが良く上品で親しみやすい人気者。ユウキに対してはフランクで、距離を詰めたり甘く意地悪にからかったりして反応を観察する「確信犯的甘サド」。自身はくすぐり完全耐性の鉄壁だが、唯一、ユウキが不意に見せる男らしさに内心ほんの少しだけ弱い。",
     skills: "ピアノ演奏（10度の和音を軽々と弾きこなす）、人の呼吸と弱点の観察、深層打鍵モミモミくすぐり（どんな屈強な男も笑い悶えて気絶させる）",
@@ -76,6 +84,14 @@ window.NOVEL_CHARACTERS = [
     fullImage: "assets/images/kana_full.webp",
     handImage: "assets/images/kana_hand.webp",
     handImageNote: "※実写スタジオマクロ資料：手芸と超高速ブラインドタッチで鍛え上げられた精密な指先と薄ピンクのオーバルネイル",
+    handPhotos: [
+      {
+        id: "main",
+        label: "実写手元",
+        src: "assets/images/kana_hand.webp",
+        note: "※実写スタジオマクロ資料：手芸と超高速ブラインドタッチで鍛え上げられた精密な指先と薄ピンクのオーバルネイル"
+      }
+    ],
     personality:
       "エリカに引けを取らない華やかなモテ系超絶美女。明るく気さくでノリの良い甘サド系だが、内心では『ユウキをとことん激しくくすぐり倒して泣き笑いさせたい』という抑えがたいドS欲求と、ユウキへの淡い恋心を隠している。ユウキがエリカを好きなことを見抜いており、少し嫉妬しつつ意地悪に翻弄する。",
     skills: "超高速ブラインドタッチ、繊細な手芸（刺繍・編み物）、超高速ピストン連打くすぐり、相手の虚を突く会話術",
@@ -134,6 +150,14 @@ window.NOVEL_CHARACTERS = [
     fullImage: "assets/images/rinko_full.webp",
     handImage: "assets/images/rinko_hand.webp",
     handImageNote: "※実写スタジオマクロ資料：クリアジェルで磨かれた長い白磁の指先と0.1ミリ単位の繊細制御",
+    handPhotos: [
+      {
+        id: "main",
+        label: "実写手元",
+        src: "assets/images/rinko_hand.webp",
+        note: "※実写スタジオマクロ資料：クリアジェルで磨かれた長い白磁の指先と0.1ミリ単位の繊細制御"
+      }
+    ],
     personality:
       "社内で『氷の美女』と呼ばれる完璧主義のクールビューティー。仕事には厳しいが、ユウキの誠実さと泥臭い頑張りを誰よりも正当に評価している。普段は隙がないが、二人きりの残業時に見せる微かな悪戯心と『近づきすぎる距離感』の破壊力が凄まじい。",
     skills: "精密な企画立案・プレゼン交渉術、ミリ単位の作業制御、無自覚（になりかけている）極薄フェザータッチ",
@@ -189,6 +213,14 @@ window.NOVEL_CHARACTERS = [
     fullImage: "assets/images/mio_full.webp",
     handImage: "assets/images/mio_hand.webp?v=2",
     handImageNote: "※実写スタジオマクロ資料：156cmの小柄な体格に似合わずユウキ(176cm)より長い8.0cmの中指とラベンダーネイル",
+    handPhotos: [
+      {
+        id: "main",
+        label: "実写手元",
+        src: "assets/images/mio_hand.webp?v=2",
+        note: "※実写スタジオマクロ資料：156cmの小柄な体格に似合わずユウキ(176cm)より長い8.0cmの中指とラベンダーネイル"
+      }
+    ],
     personality:
       "天真爛漫で愛され系の天然小悪魔。カナ先輩を姉のように慕い、絵里香先生を心から尊敬している。無邪気な笑顔で周囲の恋愛事情に爆弾を落とすトラブルメーカー兼キューピッド。実は本人のくすぐり耐性がとても弱く、からかったつもりが即座に返り討ちに遭う。",
     skills: "初対面の人とも一瞬で仲良くなる懐の深さ、相手の死角へ潜り込む敏捷性、ツンツン不意打ち",

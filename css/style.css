@@ -1436,6 +1436,98 @@ body.disable-char-links .char-inline-link {
   line-height: 1.5;
 }
 
+.hand-angle-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.hand-angle-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.hand-angle-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.hand-angle-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.hand-photo-stage {
+  position: relative;
+}
+
+.hand-angle-counter {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(18, 16, 15, 0.72);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+  backdrop-filter: blur(4px);
+}
+
+.hand-thumb-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.hand-thumb-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-elevated);
+  transition: border-color 140ms ease, transform 140ms ease;
+}
+
+.hand-thumb-btn img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.hand-thumb-btn span {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.hand-thumb-btn.is-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.hand-thumb-btn.is-active span {
+  color: var(--accent);
+}
+
 .hand-dims-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

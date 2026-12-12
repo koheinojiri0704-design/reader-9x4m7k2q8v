@@ -19,6 +19,7 @@
     currentChapterId: null, // null = cover view
     activeEncyCharId: "erika",
     activeEncyTab: "profile",
+    activeHandPhotoIdx: 0,
     portraitMode: "face", // "face" | "full"
     spoilerOpen: false,
     lightboxItems: [],
@@ -614,6 +615,7 @@
   function openEncyclopedia(charId, tab) {
     state.activeEncyCharId = charId || state.activeEncyCharId || "erika";
     state.activeEncyTab = tab || state.activeEncyTab || "profile";
+    state.activeHandPhotoIdx = 0;
     state.spoilerOpen = false;
     els.encyclopediaModal.hidden = false;
     document.body.style.overflow = "hidden";
@@ -644,6 +646,7 @@
       `;
       btn.addEventListener("click", () => {
         state.activeEncyCharId = item.id;
+        state.activeHandPhotoIdx = 0;
         state.spoilerOpen = false;
         renderEncyclopedia();
       });
@@ -808,14 +811,51 @@
       })
       .join("");
 
+    const handPhotos = Array.isArray(ch.handPhotos) && ch.handPhotos.length
+      ? ch.handPhotos
+      : [{ id: "default", label: "実写手元", src: ch.handImage, note: ch.handImageNote || "" }];
+    const activeIdx = Math.max(0, Math.min(state.activeHandPhotoIdx || 0, handPhotos.length - 1));
+    const activePhoto = handPhotos[activeIdx];
+    const hasMultiAngles = handPhotos.length > 1;
+
+    const angleTabsHtml = hasMultiAngles
+      ? `<div class="hand-angle-tabs" role="tablist" aria-label="手元アングル切替">
+          ${handPhotos
+            .map(
+              (p, i) =>
+                `<button type="button" class="hand-angle-btn ${i === activeIdx ? "is-active" : ""}" data-hand-angle-idx="${i}" role="tab" aria-selected="${i === activeIdx ? "true" : "false"}">${escapeHtml(p.label)}</button>`
+            )
+            .join("")}
+        </div>`
+      : "";
+
+    const thumbStripHtml = hasMultiAngles
+      ? `<div class="hand-thumb-strip">
+          ${handPhotos
+            .map(
+              (p, i) => `
+              <button type="button" class="hand-thumb-btn ${i === activeIdx ? "is-active" : ""}" data-hand-thumb-idx="${i}" aria-label="${escapeHtml(p.label)}を表示">
+                <img src="${escapeHtml(p.src)}" alt="${escapeHtml(p.label)}" />
+                <span>${escapeHtml(p.label)}</span>
+              </button>`
+            )
+            .join("")}
+        </div>`
+      : "";
+
     els.encyContent.innerHTML = `
       <div class="hand-dossier-grid">
         <div>
           <div class="hand-photo-card">
-            <button type="button" id="btnZoomHandPhoto" class="hand-photo-btn" aria-label="手元画像を拡大表示">
-              <img src="${escapeHtml(ch.handImage)}" alt="${escapeHtml(ch.fullName)}の手元クローズアップ" />
-            </button>
-            <div class="hand-photo-note">${escapeHtml(ch.handImageNote || "")}</div>
+            ${angleTabsHtml}
+            <div class="hand-photo-stage">
+              <button type="button" id="btnZoomHandPhoto" class="hand-photo-btn" aria-label="手元画像を拡大表示">
+                <img src="${escapeHtml(activePhoto.src)}" alt="${escapeHtml(ch.fullName)}の手元クローズアップ（${escapeHtml(activePhoto.label)}）" />
+              </button>
+              ${hasMultiAngles ? `<span class="hand-angle-counter">${activeIdx + 1} / ${handPhotos.length}・${escapeHtml(activePhoto.label)}</span>` : ""}
+            </div>
+            ${thumbStripHtml}
+            <div class="hand-photo-note">${escapeHtml(activePhoto.note || ch.handImageNote || "")}</div>
           </div>
 
           <div class="svg-hand-card">
@@ -870,8 +910,23 @@
       </div>
     `;
 
+    document.querySelectorAll("[data-hand-angle-idx], [data-hand-thumb-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const raw = btn.getAttribute("data-hand-angle-idx") ?? btn.getAttribute("data-hand-thumb-idx");
+        const nextIdx = Number(raw);
+        if (!Number.isNaN(nextIdx)) {
+          state.activeHandPhotoIdx = nextIdx;
+          renderHandsTab(ch);
+        }
+      });
+    });
+
     document.getElementById("btnZoomHandPhoto").addEventListener("click", () => {
-      openLightbox([{ src: ch.handImage, caption: `${ch.fullName} — 手元資料（中指 ${ch.middleFingerCm}cm）` }], 0);
+      const lightboxPhotos = handPhotos.map((p) => ({
+        src: p.src,
+        caption: `${ch.fullName} — ${p.label}（中指 ${ch.middleFingerCm}cm）`
+      }));
+      openLightbox(lightboxPhotos, activeIdx);
     });
     document.getElementById("btnToggleYukiRef").addEventListener("click", () => {
       state.prefs.showYukiRef = !showRef;
