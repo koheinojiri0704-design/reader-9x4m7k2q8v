@@ -187,7 +187,7 @@ window.NOVEL_CHARACTERS = [
     middleFingerCm: 8.0,
     faceImage: "assets/images/mio_face.webp",
     fullImage: "assets/images/mio_full.webp",
-    handImage: "assets/images/mio_hand.webp",
+    handImage: "assets/images/mio_hand.webp?v=2",
     handImageNote: "※実写スタジオマクロ資料：156cmの小柄な体格に似合わずユウキ(176cm)より長い8.0cmの中指とラベンダーネイル",
     personality:
       "天真爛漫で愛され系の天然小悪魔。カナ先輩を姉のように慕い、絵里香先生を心から尊敬している。無邪気な笑顔で周囲の恋愛事情に爆弾を落とすトラブルメーカー兼キューピッド。実は本人のくすぐり耐性がとても弱く、からかったつもりが即座に返り討ちに遭う。",
@@ -218,7 +218,7 @@ window.NOVEL_CHARACTERS = [
     gallery: [
       { src: "assets/images/mio_face.webp", tag: "顔アップ", caption: "白石澪 — 小動物のような無邪気さと小悪魔的な笑み" },
       { src: "assets/images/mio_full.webp", tag: "全身立ち絵", caption: "身長156cm・股下約77cm。小柄で愛らしいニット＆プリーツ姿" },
-      { src: "assets/images/mio_hand.webp", tag: "実写手元", caption: "中指8.0cm・パステルラベンダー。小柄なのにユウキより長い華奢な手" },
+      { src: "assets/images/mio_hand.webp?v=2", tag: "実写手元", caption: "中指8.0cm・パステルラベンダー。小柄なのにユウキより長い華奢な手" },
       { src: "assets/images/mio_scene.webp", tag: "専用シーン", caption: "ケーキと紅茶を前に悪戯っぽく笑うパティスリーでの一枚" },
       { src: "assets/images/illust_04_cafe_whisper.webp", tag: "第4章挿絵", caption: "カナの嫉妬に火をつける天然爆弾発言を投下した日の夜のカフェ" },
       { src: "assets/images/illust_06_girls_and_ryu.webp", tag: "第6章挿絵", caption: "カナの返り討ちに遭ったあと、リュウの18秒陥落を呆然と見つめる" }
