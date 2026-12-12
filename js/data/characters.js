@@ -57,7 +57,7 @@ window.NOVEL_CHARACTERS = [
       { src: "assets/images/erika_full.webp", tag: "全身立ち絵", caption: "身長168cm・股下約85cmの洗練されたスレンダーシルエット" },
       { src: "assets/images/erika_hand.webp", tag: "実写手元", caption: "中指8.5cm・最大開幅22.8cm。10度を軽々跨ぐ白く透き通る指先" },
       { src: "assets/images/erika_scene.webp", tag: "専用シーン", caption: "午後の防音室 — 鍵盤の上から振り返る、甘い余裕を湛えた微笑" },
-      { src: "assets/images/illust_01_hands_compare.webp", tag: "第1章挿絵", caption: "恵比寿のビストロでテーブル越しに十度のスパンを広げてユウキをからかう" },
+      { src: "assets/images/illust_01_hands_compare.webp?v=2", tag: "第1章挿絵", caption: "恵比寿のビストロでテーブル越しに十度のスパンを広げてユウキをからかう" },
       { src: "assets/images/illust_02_piano_duet.webp", tag: "第2章挿絵", caption: "距離ゼロセンチの連弾指導、鍵盤越しに伝わる白い指先の体温" },
       { src: "assets/images/illust_07_erika_rain_piano.webp", tag: "第7章挿絵", caption: "雨音のノクターン — 10度を跨ぐ白い檻に閉じ込められる夜" },
       { src: "assets/images/illust_08_cliffhanger_phone.webp", tag: "第8章挿絵", caption: "裏アカウント『@yubisaki_10th』を突きつける甘美な宣告" }
@@ -294,7 +294,7 @@ window.NOVEL_CHARACTERS = [
     gallery: [
       { src: "assets/images/yuki_face.webp", tag: "顔アップ", caption: "佐伯悠希 — 人当たりの良い平凡な笑顔の裏に、激しい妄想と秘密を抱える" },
       { src: "assets/images/yuki_full.webp", tag: "全身立ち絵", caption: "身長176cm・痩せ型。誠実そうな営業スーツ姿" },
-      { src: "assets/images/illust_01_hands_compare.webp", tag: "第1章挿絵", caption: "エリカの十度の白指を見せられ、手比べから慌てて目を逸らす瞬間" },
+      { src: "assets/images/illust_01_hands_compare.webp?v=2", tag: "第1章挿絵", caption: "エリカの十度の白指を見せられ、手比べから慌てて目を逸らす瞬間" },
       { src: "assets/images/illust_02_piano_duet.webp", tag: "第2章挿絵", caption: "防音室での至近距離連弾に呼吸を忘れる" },
       { src: "assets/images/illust_03_rinko_overtime.webp", tag: "第3章挿絵", caption: "凛子の0.1ミリの指先に凍りつく雨のオフィス" },
       { src: "assets/images/illust_05_kana_ambush.webp", tag: "第5章挿絵", caption: "カナの高速連打と秘密のモミモミに堕ちた午後" },
@@ -339,6 +339,7 @@ window.NOVEL_CHARACTERS = [
     gallery: [
       { src: "assets/images/ryu_face.webp", tag: "顔アップ", caption: "黒崎龍 — 爽やかで豪快な兄貴分の笑顔。ただしエリカの手が動くと顔面が蒼白になる" },
       { src: "assets/images/ryu_full.webp", tag: "全身立ち絵", caption: "身長184cm・ガッチリ体型。商社マンらしい堂々とした佇まい" },
+      { src: "assets/images/illust_01_hands_compare.webp?v=2", tag: "第1章挿絵", caption: "恵比寿のビストロでの同期4人再会。エリカの十度の手比べトークを隣で楽しそうに眺める" },
       { src: "assets/images/illust_06_girls_and_ryu.webp", tag: "第6章挿絵", caption: "カナを見くびって勝負を挑み、18秒で脇の下を攻略され轟沈した夜" }
     ],
     matchTerms: ["リュウ", "龍", "黒崎"],
