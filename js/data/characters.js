@@ -24,7 +24,7 @@ window.NOVEL_CHARACTERS = [
     details:
       "カナとは小学校からの親友であり、最高の共闘仲間。大学時代からユウキが自分に抱く特別な好意にも、実はかなりの確度で気づきつつ手玉に取っている。高校時代の2年先輩である彩瀬凛子とは旧知の間柄。",
     secretSpoiler:
-      "ユウキが不意に自分を守ろうとした時や、真っ直ぐ誠実な言葉を発した瞬間だけ、長年鍛えた『余裕の仮面』が揺らいで鼓動が跳ね上がる。第7章の雨夜、その動揺を誤魔化すように（そして自分の気持ちを確かめるように）ユウキをソファへ押し倒す。第8章ではカナからユウキの裏アカウント『@yubisaki_085』の存在を共有され、誰よりも静かで恐ろしく甘美な微笑を浮かべる。",
+      "ユウキが不意に自分を守ろうとした時や、真っ直ぐ誠実な言葉を発した瞬間だけ、長年鍛えた『余裕の仮面』が揺らいで鼓動が跳ね上がる。第7章の雨夜、その動揺を誤魔化すように（そして自分の気持ちを確かめるように）ユウキをソファへ押し倒す。第8章ではカナからユウキの裏アカウント『@yubisaki_10th』の存在を共有され、誰よりも静かで恐ろしく甘美な微笑を浮かべる。",
     hand: {
       lengthCm: 19.2,
       widthCm: 7.5,
@@ -48,11 +48,11 @@ window.NOVEL_CHARACTERS = [
       { src: "assets/images/erika_face.webp", tag: "顔アップ", caption: "藤宮絵里香 — 陽だまりのピアノ室での穏やかな微笑み" },
       { src: "assets/images/erika_full.webp", tag: "全身立ち絵", caption: "身長168cm・股下約85cmの洗練されたスレンダーシルエット" },
       { src: "assets/images/erika_hand.webp", tag: "実写手元", caption: "中指8.5cm・最大開幅22.8cm。10度を軽々跨ぐ白く透き通る指先" },
-      { src: "assets/images/erika_scene.webp", tag: "専用シーン", caption: "午後の防音室 —「私の指は10度まで届くんだから」" },
-      { src: "assets/images/illust_01_hands_compare.webp", tag: "第1章挿絵", caption: "恵比寿のビストロでユウキと手のひらを合わせた瞬間" },
-      { src: "assets/images/illust_02_piano_duet.webp", tag: "第2章挿絵", caption: "距離ゼロセンチの連弾指導、脇腹を掠めた親指の余韻" },
-      { src: "assets/images/illust_07_erika_rain_piano.webp", tag: "第7章挿絵", caption: "雨音のノクターン — 8.5cmの白い檻に閉じ込められる夜" },
-      { src: "assets/images/illust_08_cliffhanger_phone.webp", tag: "第8章挿絵", caption: "裏アカウント『@yubisaki_085』を突きつける甘美な宣告" }
+      { src: "assets/images/erika_scene.webp", tag: "専用シーン", caption: "午後の防音室 — 鍵盤の上から振り返る、甘い余裕を湛えた微笑" },
+      { src: "assets/images/illust_01_hands_compare.webp", tag: "第1章挿絵", caption: "恵比寿のビストロでテーブル越しに十度のスパンを広げてユウキをからかう" },
+      { src: "assets/images/illust_02_piano_duet.webp", tag: "第2章挿絵", caption: "距離ゼロセンチの連弾指導、鍵盤越しに伝わる白い指先の体温" },
+      { src: "assets/images/illust_07_erika_rain_piano.webp", tag: "第7章挿絵", caption: "雨音のノクターン — 10度を跨ぐ白い檻に閉じ込められる夜" },
+      { src: "assets/images/illust_08_cliffhanger_phone.webp", tag: "第8章挿絵", caption: "裏アカウント『@yubisaki_10th』を突きつける甘美な宣告" }
     ],
     matchTerms: ["絵里香", "エリカ", "藤宮"],
     linkHighlightColor: "#9E3B33"
@@ -75,14 +75,14 @@ window.NOVEL_CHARACTERS = [
     faceImage: "assets/images/kana_face.webp",
     fullImage: "assets/images/kana_full.webp",
     handImage: "assets/images/kana_hand.webp",
-    handImageNote: "※手元拡大資料：手芸と超高速ブラインドタッチで鍛え上げられた精密な指先と薄ピンクのオーバルネイル",
+    handImageNote: "※実写スタジオマクロ資料：手芸と超高速ブラインドタッチで鍛え上げられた精密な指先と薄ピンクのオーバルネイル",
     personality:
       "エリカに引けを取らない華やかなモテ系超絶美女。明るく気さくでノリの良い甘サド系だが、内心では『ユウキをとことん激しくくすぐり倒して泣き笑いさせたい』という抑えがたいドS欲求と、ユウキへの淡い恋心を隠している。ユウキがエリカを好きなことを見抜いており、少し嫉妬しつつ意地悪に翻弄する。",
     skills: "超高速ブラインドタッチ、繊細な手芸（刺繍・編み物）、超高速ピストン連打くすぐり、相手の虚を突く会話術",
     details:
       "エリカとは小学校からの親友でありながら、ユウキを（あるいは『誰が一番うまく男性を堕とせるか』を）巡って密かにライバル視もする共闘仲間。2人きりの時はエリカ直伝以上の脇腹モミモミまで披露する技巧派。",
     secretSpoiler:
-      "実は高校・大学時代から、いじられ役のユウキが時折見せる優しさに人知れず惹かれていた。第5章で自室にてユウキの何気ない褒め言葉に顔を赤らめた反動から、ついに長年の欲求を決壊させ単独攻略を敢行。さらに第4章のカフェでユウキのスマホに一瞬映った通知を見逃さず、執念で『@yubisaki_085』を特定する。",
+      "実は高校・大学時代から、いじられ役のユウキが時折見せる優しさに人知れず惹かれていた。第5章で自室にてユウキの何気ない褒め言葉に顔を赤らめた反動から、ついに長年の欲求を決壊させ単独攻略を敢行。さらに第4章のカフェでユウキのスマホに一瞬映った通知を見逃さず、執念で『@yubisaki_10th』を特定する。",
     hand: {
       lengthCm: 18.5,
       widthCm: 7.3,
@@ -105,12 +105,12 @@ window.NOVEL_CHARACTERS = [
     gallery: [
       { src: "assets/images/kana_face.webp", tag: "顔アップ", caption: "早川香菜 — 琥珀色の瞳に悪戯な光を宿すカフェでの横顔" },
       { src: "assets/images/kana_full.webp", tag: "全身立ち絵", caption: "身長162cm・股下約83cm、洗練されたギャルオフィススタイル" },
-      { src: "assets/images/kana_hand.webp", tag: "手元資料", caption: "中指8.2cm・薄ピンクネイル。手芸と事務処理が育てた精密連打の指先" },
-      { src: "assets/images/kana_scene.webp", tag: "専用シーン", caption: "「あたしが本気出したら、三秒も持たないくせに」" },
+      { src: "assets/images/kana_hand.webp", tag: "実写手元", caption: "中指8.2cm・薄ピンクネイル。手芸と事務処理が育てた精密連打の指先" },
+      { src: "assets/images/kana_scene.webp", tag: "専用シーン", caption: "夕暮れのカフェ — 薄ピンクの指先で頬杖をつきながら挑発する小悪魔" },
       { src: "assets/images/illust_04_cafe_whisper.webp", tag: "第4章挿絵", caption: "カフェのブースで脇の下3センチまで迫った悪魔のデモンストレーション" },
       { src: "assets/images/illust_05_kana_ambush.webp", tag: "第5章挿絵", caption: "エリカには内緒の午後 — ソファの上の高速連打と甘美な秘密" },
-      { src: "assets/images/illust_06_girls_and_ryu.webp", tag: "第6章挿絵", caption: "澪への返り討ち＆184cmの剛腕リュウを18秒で陥落させた夜" },
-      { src: "assets/images/illust_08_cliffhanger_phone.webp", tag: "第8章挿絵", caption: "決定的な証拠『@yubisaki_085』を掲げる勝利の微笑" }
+      { src: "assets/images/illust_06_girls_and_ryu.webp", tag: "第6章挿絵", caption: "184cmの剛腕リュウを18秒で陥落させ、ユウキと澪を驚愕させた夜" },
+      { src: "assets/images/illust_08_cliffhanger_phone.webp", tag: "第8章挿絵", caption: "決定的な証拠『@yubisaki_10th』を掲げる勝利の微笑" }
     ],
     matchTerms: ["香菜", "カナ", "早川"],
     linkHighlightColor: "#B04866"
@@ -133,7 +133,7 @@ window.NOVEL_CHARACTERS = [
     faceImage: "assets/images/rinko_face.webp",
     fullImage: "assets/images/rinko_full.webp",
     handImage: "assets/images/rinko_hand.webp",
-    handImageNote: "※手元拡大資料：クリアジェルで磨かれた長い白磁の指先と0.1ミリ単位の繊細制御",
+    handImageNote: "※実写スタジオマクロ資料：クリアジェルで磨かれた長い白磁の指先と0.1ミリ単位の繊細制御",
     personality:
       "社内で『氷の美女』と呼ばれる完璧主義のクールビューティー。仕事には厳しいが、ユウキの誠実さと泥臭い頑張りを誰よりも正当に評価している。普段は隙がないが、二人きりの残業時に見せる微かな悪戯心と『近づきすぎる距離感』の破壊力が凄まじい。",
     skills: "精密な企画立案・プレゼン交渉術、ミリ単位の作業制御、無自覚（になりかけている）極薄フェザータッチ",
@@ -163,8 +163,8 @@ window.NOVEL_CHARACTERS = [
     gallery: [
       { src: "assets/images/rinko_face.webp", tag: "顔アップ", caption: "彩瀬凛子 — 夕暮れのオフィスで見せるクールな知性と微かな笑み" },
       { src: "assets/images/rinko_full.webp", tag: "全身立ち絵", caption: "身長171cm・股下約86cm。凛とした立ち姿と書類を抱える長い指" },
-      { src: "assets/images/rinko_hand.webp", tag: "手元資料", caption: "中指8.4cm・クリアジェル。0.1ミリの隙間すら見逃さない白磁の指先" },
-      { src: "assets/images/rinko_scene.webp", tag: "専用シーン", caption: "「……面白い反応をするのね、佐伯くん」" },
+      { src: "assets/images/rinko_hand.webp", tag: "実写手元", caption: "中指8.4cm・クリアジェル。0.1ミリの隙間すら見逃さない白磁の指先" },
+      { src: "assets/images/rinko_scene.webp", tag: "専用シーン", caption: "夜景を見下ろす窓辺で髪を下ろし、袖口を整える穏やかなオフの横顔" },
       { src: "assets/images/illust_03_rinko_overtime.webp", tag: "第3章挿絵", caption: "雨の残業時間、襟元を直しながら首筋を掠めた0.1ミリの衝撃" }
     ],
     matchTerms: ["凛子", "リンコ", "彩瀬"],
@@ -193,7 +193,7 @@ window.NOVEL_CHARACTERS = [
       "天真爛漫で愛され系の天然小悪魔。カナ先輩を姉のように慕い、絵里香先生を心から尊敬している。無邪気な笑顔で周囲の恋愛事情に爆弾を落とすトラブルメーカー兼キューピッド。実は本人のくすぐり耐性がとても弱く、からかったつもりが即座に返り討ちに遭う。",
     skills: "初対面の人とも一瞬で仲良くなる懐の深さ、相手の死角へ潜り込む敏捷性、ツンツン不意打ち",
     details:
-      "身長は156cmと最も小柄だが、指だけは驚くほど細長く、なんと中指は8.0cmと176cmのユウキ（7.8cm）より長い。第2章のピアノ教室前でユウキに『秘密の絶望』を味合わせ、第6章ではカナへのちょっかいの代償として女→女くすぐりの餌食になる。",
+      "身長は156cmと最も小柄だが、指だけは驚くほど細長く、実は中指は8.0cmと176cmのユウキ（7.8cm）より長い（本人は大雑把に『背は小さいけど手は大きい』としか認識していない）。第2章のピアノ教室前でユウキに密かな衝撃を与え、第6章ではカナへのちょっかいの代償として女→女くすぐりの餌食になる。",
     secretSpoiler:
       "実は絵里香のピアノ教室と香菜の職場の両方に通じている唯一の人物であり、無邪気な一言でエリカとカナ双方のライバル心に火をつけ、さらには秋の箱根コテージ旅行を全員で確定させてしまう本作最大の運命の推進役。",
     hand: {
@@ -219,9 +219,9 @@ window.NOVEL_CHARACTERS = [
       { src: "assets/images/mio_face.webp", tag: "顔アップ", caption: "白石澪 — 小動物のような無邪気さと小悪魔的な笑み" },
       { src: "assets/images/mio_full.webp", tag: "全身立ち絵", caption: "身長156cm・股下約77cm。小柄で愛らしいニット＆プリーツ姿" },
       { src: "assets/images/mio_hand.webp", tag: "実写手元", caption: "中指8.0cm・パステルラベンダー。小柄なのにユウキより長い華奢な手" },
-      { src: "assets/images/mio_scene.webp", tag: "専用シーン", caption: "「えへへ、私の指、佐伯さんより長いんですよ？」" },
-      { src: "assets/images/illust_04_cafe_whisper.webp", tag: "第4章挿絵", caption: "カナの嫉妬に火をつける天然爆弾発言を投下したカフェの午後" },
-      { src: "assets/images/illust_06_girls_and_ryu.webp", tag: "第6章挿絵", caption: "カナの返り討ちに遭って笑い転げ、箱根旅行の計画を決定づけた夜" }
+      { src: "assets/images/mio_scene.webp", tag: "専用シーン", caption: "ケーキと紅茶を前に悪戯っぽく笑うパティスリーでの一枚" },
+      { src: "assets/images/illust_04_cafe_whisper.webp", tag: "第4章挿絵", caption: "カナの嫉妬に火をつける天然爆弾発言を投下した日の夜のカフェ" },
+      { src: "assets/images/illust_06_girls_and_ryu.webp", tag: "第6章挿絵", caption: "カナの返り討ちに遭ったあと、リュウの18秒陥落を呆然と見つめる" }
     ],
     matchTerms: ["澪", "ミオ", "白石"],
     linkHighlightColor: "#7E5EA8"
@@ -248,9 +248,9 @@ window.NOVEL_CHARACTERS = [
       "普段はグループ内のいじられ役兼ツッコミ役。176cmと背はあるが実はひ弱で、エリカやカナに組み伏せられると全く逃げられず、走るスピードすら二人より遅いことを必死に隠している。ただし、仕事や大切な人のピンチでは不思議と誠実で男らしい芯を見せる。",
     skills: "誠実な顧客ヒアリング（社内評価が高い）、高速ツッコミ、秘密の妄想小説執筆・観測記録投稿",
     details:
-      "大学時代から8年間、エリカにずっと片想いしているが素直になれず1人で葛藤中。同時にカナの距離の詰め方や、職場の上司・凛子の不意の優しさにもドキドキ翻弄されてしまう。実は筋金入りの『指フェチ＆くすぐられフェチ』であり、深夜に裏のXアカウント『@yubisaki_085』を嗜むのが日課（2人には死んでもバレてはいけない）。",
+      "大学時代から8年間、エリカにずっと片想いしているが素直になれず1人で葛藤中。同時にカナの距離の詰め方や、職場の上司・凛子の不意の優しさにもドキドキ翻弄されてしまう。実は筋金入りの『指フェチ＆くすぐられフェチ』であり、深夜に裏のXアカウント『@yubisaki_10th』を嗜むのが日課（2人には死んでもバレてはいけない）。",
     secretSpoiler:
-      "裏アカウント『@yubisaki_085』で絵里香の8.5cmと香菜の8.2cmへの妄想をひっそり綴っていたことが第4章を機に香菜へ感づかれ、第1巻最終盤（第8章）でついに二人の前に突きつけられてしまう。",
+      "裏アカウント『@yubisaki_10th』で絵里香の十度を跨ぐ指や香菜の高速連打への妄想をひっそり綴っていたことが第4章を機に香菜へ感づかれ、第1巻最終盤（第8章）でついに二人の前に突きつけられてしまう。",
     maleHandSummary: "手長 18.6cm ／ 手幅 8.4cm ／ 中指 7.8cm（平均的な男性の手。関節が硬く、大きく広げようとすると小指の付け根が攣りそうになる）",
     resistanceProfile: {
       level: 8,
@@ -262,7 +262,7 @@ window.NOVEL_CHARACTERS = [
     gallery: [
       { src: "assets/images/yuki_face.webp", tag: "顔アップ", caption: "佐伯悠希 — 人当たりの良い平凡な笑顔の裏に、激しい妄想と秘密を抱える" },
       { src: "assets/images/yuki_full.webp", tag: "全身立ち絵", caption: "身長176cm・痩せ型。誠実そうな営業スーツ姿" },
-      { src: "assets/images/illust_01_hands_compare.webp", tag: "第1章挿絵", caption: "エリカの8.5cmの指に7.8cmの手のひらで完全敗北する瞬間" },
+      { src: "assets/images/illust_01_hands_compare.webp", tag: "第1章挿絵", caption: "エリカの十度の白指を見せられ、手比べから慌てて目を逸らす瞬間" },
       { src: "assets/images/illust_02_piano_duet.webp", tag: "第2章挿絵", caption: "防音室での至近距離連弾に呼吸を忘れる" },
       { src: "assets/images/illust_03_rinko_overtime.webp", tag: "第3章挿絵", caption: "凛子の0.1ミリの指先に凍りつく雨のオフィス" },
       { src: "assets/images/illust_05_kana_ambush.webp", tag: "第5章挿絵", caption: "カナの高速連打と秘密のモミモミに堕ちた午後" },
